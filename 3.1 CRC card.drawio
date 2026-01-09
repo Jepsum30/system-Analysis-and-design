@@ -1,0 +1,37 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="ma7RiwoUXH4G8o-UlEcd">
+    <mxGraphModel dx="1090" dy="593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-1" value="Class Name: Appointment" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="40" width="330" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-2" value="ID: 2" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="370" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-3" value="Type: Transactional/Event" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="630" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-4" value="Discription: Represents scheduled meetings between the patient and the doctor." style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="40" y="50" width="420" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-5" value="Associated Use Cases: Schedule appointment, modity appointment, cancel appointment." style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="460" y="50" width="370" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-6" value="Responsibilities&lt;div&gt;&lt;ul&gt;&lt;li&gt;Manage appointment details and status.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="40" y="120" width="410" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-7" value="Collaborators&lt;div&gt;&lt;ul&gt;&lt;li&gt;Reminder&lt;/li&gt;&lt;li&gt;Patient&lt;/li&gt;&lt;li&gt;Receptionist&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="120" width="380" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-8" value="Attributes:&lt;div&gt;&lt;ul&gt;&lt;li&gt;ReminderId&lt;/li&gt;&lt;li&gt;DateSent&lt;/li&gt;&lt;li&gt;AppointmentID&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="40" y="520" width="790" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="GMwmu2BJ4Ayamd5sBdMx-9" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Relationships:&lt;/span&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;Linked to Appointment&lt;/li&gt;&lt;li&gt;Sent by Receptionist&lt;/li&gt;&lt;li&gt;Associated with Patient&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="40" y="680" width="790" height="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
